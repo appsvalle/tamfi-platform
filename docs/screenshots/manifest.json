@@ -1,0 +1,35 @@
+{
+  "scope": "fictional-local-demo",
+  "visually_reviewed": true,
+  "review_date": "2026-12-24",
+  "screenshots": [
+    {
+      "path": "docs/screenshots/homepage-desktop.png",
+      "sha256": "9f428a7bae59699aff74917d54b8f77226eef7ec3fc6fb0fb900d0071af24398",
+      "width": 1440,
+      "height": 1050,
+      "licence": "GPL-2.0-or-later"
+    },
+    {
+      "path": "docs/screenshots/directory-desktop.png",
+      "sha256": "9a194c8c32ccc2a96053be9a0ab51de577dbdee351cf2cd14cda93914d83f66a",
+      "width": 1440,
+      "height": 1050,
+      "licence": "GPL-2.0-or-later"
+    },
+    {
+      "path": "docs/screenshots/directory-mobile.png",
+      "sha256": "65e4de11ddbbbf7affd91e9b829d66486ebf907e9e244f622c18ef4eeec29ad6",
+      "width": 390,
+      "height": 1450,
+      "licence": "GPL-2.0-or-later"
+    },
+    {
+      "path": "docs/screenshots/bulk-preview-desktop.png",
+      "sha256": "d555f7b5cfe21f5aa40202445107661fd86632a620643571fbdc5ef63ed785a3",
+      "width": 1238,
+      "height": 664,
+      "licence": "GPL-2.0-or-later"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 <?php
-// SPDX-License-Identifier: GPL-2.0-or-later if ( ! defined( 'ABSPATH' ) ) exit;
+// SPDX-License-Identifier: GPL-2.0-or-later
+if ( ! defined( 'ABSPATH' ) ) exit;
 $events = new WP_Query( array( 'post_type' => 'mos_event', 'post_status' => 'publish', 'posts_per_page' => 8, 'meta_key' => '_mos_event_start_at', 'orderby' => 'meta_value', 'order' => 'DESC' ) ); ?>
 <section class="events" id="events"><div class="container"><span class="eyebrow">The diary</span><h2>Convenings &amp; <em>opportunities.</em></h2><p>Event times are shown in Tanzania time (EAT).</p><div class="event-list">
 <?php if ( ! $events->have_posts() ) : ?><p>Event announcements will appear here when published.</p><?php endif; ?>

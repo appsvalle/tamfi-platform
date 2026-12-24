@@ -13,3 +13,5 @@ Requirements: a fresh local WordPress installation (PHP 8.0+, MySQL/MariaDB with
 Use a fresh, isolated environment. The seeder checks the environment, local hostname, administrator capability and record markers before it writes anything. It does not create accounts, payments or invitations. Demo settings and generic sample articles may be updated on repeated runs, so keep the installation disposable. Never install the demo-safety module on the live customer site.
 
 No WordPress core files, database, real documents, photographs or production account are provided. The public source demo therefore does not reproduce the customer's private content or media library.
+
+The demo-only presentation module labels the header, statistics and footer as fictional, hides the unbundled APK download button and keeps the fictional-data banner visible. The seeder links its navigation and calls to action to the local demo pages, including installations using plain permalinks. These presentation settings are confined to the local demo.

@@ -16,6 +16,35 @@ This repository presents a carefully sanitised source edition of AppsValle's TAM
 
 The Android component is a native Java shell around the website, not a separate native implementation of every website screen. Optional payment, voting and reporting modules need their own deployment review; their presence here is not a claim that they are configured or certified for production.
 
+## Screenshots
+
+These browser captures show a disposable local installation with **fictional demo data only**. They contain no customer records, customer photographs or production administration screens.
+
+### Public homepage
+
+![Fictional membership homepage with demo banner and sample statistics](docs/screenshots/homepage-desktop.png)
+
+### Public institution directory
+
+Only the two fictional public institutions appear; the private draft stays hidden.
+
+![Desktop directory with two fictional institutions](docs/screenshots/directory-desktop.png)
+
+<details>
+<summary>See the mobile directory</summary>
+
+<img src="docs/screenshots/directory-mobile.png" width="390" alt="Mobile directory showing the same two fictional institutions in a single column">
+
+</details>
+
+### Safe bulk-edit preview
+
+Staff can review a proposed change before applying it. This capture shows a proposal only: **no bulk changes were applied**.
+
+![Bulk-edit preview for three explicitly fictional records](docs/screenshots/bulk-preview-desktop.png)
+
+The four reviewed PNGs are the only permitted documentation images. Their hashes, dimensions and licence are recorded in [the screenshot manifest](docs/screenshots/manifest.json); arbitrary uploads remain excluded.
+
 ## Repository map
 
 ```text

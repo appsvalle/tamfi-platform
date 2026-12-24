@@ -1,5 +1,6 @@
 <?php
-// SPDX-License-Identifier: GPL-2.0-or-later if ( ! defined( 'ABSPATH' ) ) exit; ?>
+// SPDX-License-Identifier: GPL-2.0-or-later
+if ( ! defined( 'ABSPATH' ) ) exit; ?>
 <section class="mission">
   <div class="container">
     <div class="mission-grid">

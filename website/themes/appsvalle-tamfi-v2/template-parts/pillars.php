@@ -1,5 +1,6 @@
 <?php
-// SPDX-License-Identifier: GPL-2.0-or-later if ( ! defined( 'ABSPATH' ) ) exit;
+// SPDX-License-Identifier: GPL-2.0-or-later
+if ( ! defined( 'ABSPATH' ) ) exit;
 $items = get_option( 'mos_programme_content', array() );
 $defaults = array(
     'energy' => array( 'title' => 'Renewable Energy Financing', 'summary' => 'Read TAMFI’s renewable energy financing programme stories and updates.', 'url' => home_url( '/category/renewableenergyfinancing/' ) ),

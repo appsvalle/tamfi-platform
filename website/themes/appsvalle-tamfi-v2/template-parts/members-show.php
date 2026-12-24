@@ -1,5 +1,6 @@
 <?php
-// SPDX-License-Identifier: GPL-2.0-or-later if ( ! defined( 'ABSPATH' ) ) exit;
+// SPDX-License-Identifier: GPL-2.0-or-later
+if ( ! defined( 'ABSPATH' ) ) exit;
 if ( ! class_exists( 'MOS_Directory' ) || ! MOS_Helpers::setting( 'directory_enabled', 1 ) ) return;
 $args = MOS_Directory::query_args( array( 'per_page' => 18 ) ); $members = new WP_Query( $args );
 if ( ! $members->have_posts() ) return; ?>

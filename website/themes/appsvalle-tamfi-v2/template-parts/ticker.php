@@ -1,5 +1,6 @@
 <?php
-// SPDX-License-Identifier: GPL-2.0-or-later if ( ! defined( 'ABSPATH' ) ) exit; ?>
+// SPDX-License-Identifier: GPL-2.0-or-later
+if ( ! defined( 'ABSPATH' ) ) exit; ?>
 <div class="ticker-band" aria-label="<?php esc_attr_e( 'Sector intelligence ticker', 'appsvalle-tamfi' ); ?>">
   <div class="ticker-rail">
     <?php

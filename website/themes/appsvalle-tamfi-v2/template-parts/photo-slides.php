@@ -1,5 +1,6 @@
 <?php
-// SPDX-License-Identifier: GPL-2.0-or-later if ( ! defined( 'ABSPATH' ) ) exit; $slides = get_option( 'mos_home_slides', array() ); if ( ! $slides ) return; ?>
+// SPDX-License-Identifier: GPL-2.0-or-later
+if ( ! defined( 'ABSPATH' ) ) exit; $slides = get_option( 'mos_home_slides', array() ); if ( ! $slides ) return; ?>
 <section class="tamfi-photo-slides container" aria-label="TAMFI photographs">
 <?php foreach ( $slides as $index => $slide ) : ?><figure data-slide <?php if ( $index ) echo 'hidden'; ?>><img src="<?php echo esc_url( $slide['url'] ); ?>" alt="<?php echo esc_attr( $slide['alt'] ); ?>" loading="lazy"><figcaption><?php echo esc_html( $slide['caption'] ); ?></figcaption></figure><?php endforeach; ?>
 <?php if ( count( $slides ) > 1 ) : ?><div><button type="button" data-prev>Previous photograph</button> <button type="button" data-next>Next photograph</button> <button type="button" data-pause aria-pressed="false">Pause slideshow</button></div><?php endif; ?></section>

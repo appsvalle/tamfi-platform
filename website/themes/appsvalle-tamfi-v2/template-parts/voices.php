@@ -1,5 +1,6 @@
 <?php
-// SPDX-License-Identifier: GPL-2.0-or-later if ( ! defined( 'ABSPATH' ) ) exit;
+// SPDX-License-Identifier: GPL-2.0-or-later
+if ( ! defined( 'ABSPATH' ) ) exit;
 
 $yt_channel = trim( (string) avtamfi_opt( 'yt_channel', 'https://www.youtube.com/@tamfi' ) );
 $yt_ids     = trim( (string) avtamfi_opt( 'yt_video_ids', '' ) );

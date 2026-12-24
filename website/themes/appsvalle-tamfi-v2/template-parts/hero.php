@@ -1,5 +1,6 @@
 <?php
-// SPDX-License-Identifier: GPL-2.0-or-later if ( ! defined( 'ABSPATH' ) ) exit;
+// SPDX-License-Identifier: GPL-2.0-or-later
+if ( ! defined( 'ABSPATH' ) ) exit;
 
 $line2     = avtamfi_opt( 'hero_line2', 'the unbanked' );
 $line2_em  = avtamfi_opt( 'hero_line2_em', 'unbanked' );

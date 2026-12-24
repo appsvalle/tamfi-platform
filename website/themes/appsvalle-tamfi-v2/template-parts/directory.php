@@ -1,5 +1,6 @@
 <?php
-// SPDX-License-Identifier: GPL-2.0-or-later if ( ! defined( 'ABSPATH' ) ) exit; ?>
+// SPDX-License-Identifier: GPL-2.0-or-later
+if ( ! defined( 'ABSPATH' ) ) exit; ?>
 <section class="directory-wrap" id="directory"><div class="container">
 <span class="eyebrow">Member directory</span><h2>Find a <em>TAMFI member</em> near you.</h2>
 <p>Search listed institutions by name, product or regions served. Directory inclusion is not a regulatory licence endorsement.</p>
