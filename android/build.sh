@@ -7,14 +7,8 @@ TOOLS="$SDK/build-tools/${ANDROID_BUILD_TOOLS:-37.0.0}"
 ANDROID_JAR="$SDK/platforms/${ANDROID_PLATFORM:-android-37.0}/android.jar"
 if [[ -n "${JAVA_HOME:-}" ]]; then JAVAC="$JAVA_HOME/bin/javac"; JAR="$JAVA_HOME/bin/jar"; else JAVAC=javac; JAR=jar; fi
 mkdir -p build/classes build/dex build/generated/com/appsvalle/tamfi/demo dist
-python3 - "${DEMO_SITE_URL:-https://example.invalid/}" <<'PY'
-import sys,json,pathlib,urllib.parse
-u=urllib.parse.urlsplit(sys.argv[1])
-if u.scheme!='https' or not u.hostname or u.username or u.password or u.query or u.fragment or u.path not in ('','/') or u.port not in (None,443):raise SystemExit('Use a plain HTTPS demo origin, without credentials, path or query.')
-if u.hostname.lower() in ('tamfi.com','www.tamfi.com'):raise SystemExit('Use a separate disposable demo origin, not the customer site.')
-url=urllib.parse.urlunsplit(('https',u.netloc,'/','',''))
-p=pathlib.Path('build/generated/com/appsvalle/tamfi/demo/BuildConfig.java');p.write_text('package com.appsvalle.tamfi.demo; final class BuildConfig { static final String HOME='+json.dumps(url)+'; }\n')
-PY
+python3 configure_demo.py "${DEMO_SITE_URL:-https://example.invalid/}"
+
 "$TOOLS/aapt2" compile --dir res -o build/resources.zip
 "$TOOLS/aapt2" link -I "$ANDROID_JAR" --manifest AndroidManifest.xml --java build/generated -o build/resources.apk build/resources.zip
 sources=(); while IFS= read -r -d '' file; do sources+=("$file"); done < <(find src build/generated -name '*.java' -print0)

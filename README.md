@@ -1,5 +1,7 @@
 # TAMFI Platform · AppsValle
 
+[![TAMFI CI](https://github.com/appsvalle/tamfi-platform/actions/workflows/checks.yml/badge.svg)](https://github.com/appsvalle/tamfi-platform/actions/workflows/checks.yml)
+
 **Membership websites, private member administration and an Android companion — built by AppsValle.**
 
 This repository presents a carefully sanitised source edition of AppsValle's TAMFI work. It combines an editorial WordPress theme, the MemberOS plugin, a privacy and reversible bulk-edit module, and a Java Android companion. The included demonstration records are entirely fictional.
@@ -104,3 +106,11 @@ Some theme text reflects the original project's subject matter. The local-demo s
 Website code and accompanying repository material outside `android/` use **GPL-2.0-or-later**. The Android component uses **Apache-2.0**. See [LICENSE.md](LICENSE.md) and [third-party notes](docs/THIRD-PARTY.md). Customer branding and content are outside the software licence.
 
 Built and maintained by [AppsValle](https://appsvalle.com) · [GitHub profile](https://github.com/appsvalle).
+
+## Automatic build and test checks
+
+Pushes to `main`, pull requests and manual runs execute [TAMFI CI](.github/workflows/checks.yml). It checks source privacy, reviewed screenshots, JavaScript/PHP syntax, demo-origin configuration, WordPress workflows on PHP 8.3 and 8.4, an unsigned Android build and Android origin routing on a disposable emulator.
+
+WordPress tests install version 7.2 into a new temporary directory and an empty MySQL service, using fictional members only. They exercise safe bulk-edit permissions, concurrency, rollback, replay protection, conditional undo, public contact privacy, repeat seeding and outgoing-mail/HTTP isolation. Public demo pages are checked on loopback only.
+
+The workflow has read-only repository permissions and no live-server or production signing secrets. A new temporary test certificate is used only for the demo emulator, then deleted. Only short fictional test reports are kept for five days; no site database, WordPress configuration, APK, keystore or release is uploaded. It cannot deploy the live site. See [the testing guide](docs/TESTING.md) for scope and limitations.

@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.appsvalle.tamfi.demoqa">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+  <application android:label="TAMFI isolated demo tests"/>
+  <instrumentation android:name="com.appsvalle.tamfi.demo.OriginInstrumentation" android:targetPackage="com.appsvalle.tamfi.demo"/>
+</manifest>
