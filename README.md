@@ -43,7 +43,17 @@ Staff can review a proposed change before applying it. This capture shows a prop
 
 ![Bulk-edit preview for three explicitly fictional records](docs/screenshots/bulk-preview-desktop.png)
 
-The four reviewed PNGs are the only permitted documentation images. Their hashes, dimensions and licence are recorded in [the screenshot manifest](docs/screenshots/manifest.json); arbitrary uploads remain excluded.
+The seven reviewed PNGs are the only permitted documentation images. Their hashes, dimensions and licence are recorded in [the screenshot manifest](docs/screenshots/manifest.json); arbitrary uploads remain excluded.
+
+### Android companion demo
+
+Actual Android 16 emulator captures using the same fictional local dataset. The native app provides Home, Members and Staff sign-in navigation; the website supplies the content and permissions. No real staff account was used.
+
+| Homepage | Member directory | Staff sign-in help |
+| --- | --- | --- |
+| <img src="docs/screenshots/android-homepage.png" width="260" alt="Android app with native navigation and fictional homepage"> | <img src="docs/screenshots/android-directory.png" width="260" alt="Android directory showing a clearly fictional institution"> | <img src="docs/screenshots/android-signin-help.png" width="260" alt="Native staff sign-in guidance without credentials"> |
+
+For capture only, a private harness used emulator-loopback HTTP and a disposable demo signing key. Its APK, code changes and key are not published. The public Android source still requires HTTPS, rejects cleartext traffic and cancels invalid certificates. These images demonstrate the interface, not a store release or production sign-in test. See [capture notes](docs/ANDROID-SCREENSHOTS.md).
 
 ## Repository map
 

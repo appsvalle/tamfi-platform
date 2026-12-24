@@ -30,6 +30,27 @@
       "width": 1238,
       "height": 664,
       "licence": "GPL-2.0-or-later"
+    },
+    {
+      "path": "docs/screenshots/android-signin-help.png",
+      "sha256": "f5d7eda469d984a5771251bbad9907e6a9973abe49028335093d0f7eaf0495d5",
+      "width": 1080,
+      "height": 1920,
+      "licence": "GPL-2.0-or-later"
+    },
+    {
+      "path": "docs/screenshots/android-homepage.png",
+      "sha256": "0dc27649a296ab35e1d487ec9a2f24d226608f6e80d4fbb3476be1db2d9b26a6",
+      "width": 1080,
+      "height": 1920,
+      "licence": "GPL-2.0-or-later"
+    },
+    {
+      "path": "docs/screenshots/android-directory.png",
+      "sha256": "f5892dcdbee1325b581a8ae1e9988bf3c6e5e11a89211094a34851b51c1a7dc7",
+      "width": 1080,
+      "height": 1920,
+      "licence": "GPL-2.0-or-later"
     }
   ]
 }

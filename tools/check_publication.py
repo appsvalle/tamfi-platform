@@ -15,6 +15,9 @@ APPROVED_SCREENSHOTS = {
     'docs/screenshots/directory-desktop.png',
     'docs/screenshots/directory-mobile.png',
     'docs/screenshots/bulk-preview-desktop.png',
+    'docs/screenshots/android-homepage.png',
+    'docs/screenshots/android-directory.png',
+    'docs/screenshots/android-signin-help.png',
 }
 BAD_EXTENSIONS = {'.sql', '.csv', '.xlsx', '.docx', '.pdf', '.zip', '.apk', '.aab',
                   '.idsig', '.jks', '.keystore', '.pem', '.key', '.p12', '.pfx',
