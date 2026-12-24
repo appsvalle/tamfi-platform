@@ -1,0 +1,29 @@
+[
+  {
+    "id": "DEMO-001",
+    "name": "DEMO ONLY \u2014 Example Savings Cooperative",
+    "status": "active",
+    "region": "Arusha",
+    "public": true,
+    "leader": "Demo Leader One",
+    "email": "leader.one@example.invalid"
+  },
+  {
+    "id": "DEMO-002",
+    "name": "DEMO ONLY \u2014 Example Finance Institution",
+    "status": "active",
+    "region": "Dar es Salaam",
+    "public": true,
+    "leader": "Demo Leader Two",
+    "email": "leader.two@example.invalid"
+  },
+  {
+    "id": "DEMO-003",
+    "name": "DEMO ONLY \u2014 Example Training Provider",
+    "status": "submitted",
+    "region": "Mwanza",
+    "public": false,
+    "leader": "Demo Leader Three",
+    "email": "leader.three@example.invalid"
+  }
+]

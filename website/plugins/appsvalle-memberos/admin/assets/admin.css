@@ -1,0 +1,92 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+/* ============================================================
+   AppsValle MemberOS — Admin Console Styles
+   ============================================================ */
+
+.mos-admin-wrap {
+  --mos-navy: #0a3d55;
+  --mos-gold: #c9a227;
+  --mos-cream: #f7f3ea;
+  --mos-ink: #0d1b25;
+  --mos-mute: #6b7b85;
+  --mos-line: #e0d8c2;
+}
+
+.mos-admin-title {
+  display: flex; align-items: baseline; gap: 1rem;
+  border-bottom: 2px solid var(--mos-gold);
+  padding-bottom: .6rem; margin-bottom: 1.25rem !important;
+}
+.mos-admin-title__l { font-size: 1.6rem; font-weight: 700; color: var(--mos-navy); letter-spacing: -.01em; }
+.mos-admin-title__s { font-size: .95rem; color: var(--mos-mute); font-weight: 400; }
+
+.mos-admin-grid {
+  display: grid; gap: 1rem; margin-bottom: 1.25rem;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+}
+.mos-admin-grid--2col { grid-template-columns: 1fr 1fr; }
+@media (max-width: 1100px){ .mos-admin-grid, .mos-admin-grid--2col { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 700px) { .mos-admin-grid, .mos-admin-grid--2col { grid-template-columns: 1fr; } }
+
+.mos-admin-card {
+  background: #fff; border: 1px solid var(--mos-line);
+  border-left: 3px solid var(--mos-gold);
+  padding: 1.1rem 1.25rem; border-radius: 4px;
+}
+.mos-admin-card--stat .mos-admin-card__value {
+  font-size: 2rem; font-weight: 700; color: var(--mos-navy); line-height: 1.1;
+}
+.mos-admin-card__label {
+  font-size: .72rem; text-transform: uppercase; letter-spacing: .08em;
+  color: #8a6d10; font-weight: 600; margin-bottom: .25rem;
+}
+.mos-admin-card__sub { font-size: .85rem; color: var(--mos-mute); margin-top: .2rem; }
+.mos-admin-card__h {
+  margin: 0 0 .75rem; font-size: .85rem; letter-spacing: .06em;
+  text-transform: uppercase; color: #8a6d10;
+  border-bottom: 1px solid var(--mos-line); padding-bottom: .5rem;
+}
+
+.mos-admin-table { width: 100%; border-collapse: collapse; }
+.mos-admin-table th, .mos-admin-table td { padding: .55rem .6rem; border-bottom: 1px solid #f0e8d0; text-align: left; }
+.mos-admin-table th { font-size: .75rem; color: var(--mos-mute); text-transform: uppercase; letter-spacing: .05em; }
+.mos-admin-table td.ar { text-align: right; }
+
+.mos-admin-list { margin: 0; padding: 0; list-style: none; }
+.mos-admin-list li {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: .5rem 0; border-bottom: 1px solid #f0e8d0;
+}
+.mos-admin-list li:last-child { border-bottom: 0; }
+
+.mos-muted { color: var(--mos-mute); font-size: .85rem; }
+.mos-admin-footer { margin-top: 2rem; color: var(--mos-mute); font-size: .8rem; }
+
+/* Tier badges in admin */
+.mos-tier {
+  display: inline-block; padding: .15rem .55rem; font-size: .72rem;
+  font-weight: 600; text-transform: uppercase; letter-spacing: .05em;
+  background: #f7f3ea; color: var(--mos-navy); border: 1px solid var(--mos-gold); border-radius: 999px;
+}
+.mos-tier--general   { background: #e7f1f6; border-color: #0a3d55; color: #0a3d55; }
+.mos-tier--associate { background: #fbf2d6; border-color: #c9a227; color: #735c10; }
+.mos-tier--honoraria { background: #f5e3e0; border-color: #a14a39; color: #6b2519; }
+
+/* Status pills */
+.mos-status {
+  display: inline-block; padding: .12rem .5rem; font-size: .72rem;
+  font-weight: 600; border-radius: 999px;
+}
+.mos-status--active    { background: #d8efd8; color: #1f5a1f; }
+.mos-status--approved  { background: #d8efd8; color: #1f5a1f; }
+.mos-status--submitted { background: #fbf2d6; color: #735c10; }
+.mos-status--review    { background: #fbf2d6; color: #735c10; }
+.mos-status--draft     { background: #e8e8e8; color: #555;    }
+.mos-status--suspended { background: #f5d4cc; color: #7a2418; }
+.mos-status--lapsed    { background: #f5d4cc; color: #7a2418; }
+.mos-status--expelled  { background: #f5d4cc; color: #7a2418; }
+.mos-status--pending   { background: #fbf2d6; color: #735c10; }
+
+/* Tier editor table in settings */
+.mos-admin-tiers thead th { background: #f7f3ea; padding: .5rem; }
+.mos-admin-tiers tbody td { vertical-align: top; padding: .5rem .35rem; }
